@@ -58,11 +58,7 @@ AARO_API_AUTH_FAIL_LIMIT=10
 Note: If switching from local Ollama, remove duplicate keys in .env so later blank lines do not silently overwrite earlier values. Always restart Uvicorn after editing .env.3. Run the Backend Serveruvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 Interactive API documentation will be available at http://127.0.0.1:8000/docs.Security Best PracticesProtect API Keys: Keep AARO_LLM_API_KEY and AARO_API_KEY strictly in .env (listed in .gitignore). Rotate keys immediately if exposed.Read-Only Agent SQL: Always point AARO_DATABASE_READONLY_URL to a restricted PostgreSQL role with SELECT-only permissions.Public Deployment: Never leave AARO_API_KEY empty when binding AARO_API_HOST to a public interface.Future Scope & RoadmapScalability: Parameterized ingestion across all 760+ Indian districts, cloud-native job workers, and multilingual AI chat (Telugu, Hindi, regional languages).Efficiency: Pre-cached regional Geofabrik .osm.pbf extracts and incremental road-network graph updates when new facilities are added.Robustness: Multi-provider LLM failover, ground-truth validation against NHM facility registries, and live ambulance GPS travel-time feeds.License & Data AttributionGeospatial facility and road data © OpenStreetMap contributors (ODbL).Population rasters provided by WorldPop.Administrative boundaries provided by geoBoundaries.
 
-
-| Catchment Map | Model Output |
-| :---: | :---: |
-| ![30-min catchment](assets/catchment-30m.png) | ![2SFCA score](assets/2sfca-score.png) |
-
+[![Aarogya-Access Architecture](assets/UI.png)](assets/UI.png)
 
 
 
